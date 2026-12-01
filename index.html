@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gaganashree — CSE Student &amp; AI Enthusiast</title>
+
+  <!-- ===== SEO ===== -->
+  <meta name="description" content="Gaganashree — B.E. Computer Science student at PESITM, Shivamogga. Passionate about AI, software and web development.">
+  <meta name="author" content="Gaganashree">
+  <meta name="keywords" content="Gaganashree, CSE, PESITM, AI, Python, portfolio, developer">
+
+  <!-- ===== Open Graph ===== -->
+  <meta property="og:title" content="Gaganashree — Portfolio">
+  <meta property="og:description" content="CSE student passionate about AI and building useful software.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/gaganashree.jpg">
+
+  <!-- ===== Square favicon (inline SVG) ===== -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230a1018'/><rect x='6' y='6' width='88' height='88' fill='none' stroke='%2322d3ee' stroke-width='6'/><text x='50' y='68' font-size='50' font-family='monospace' font-weight='bold' text-anchor='middle' fill='%2322d3ee'>G</text></svg>">
+
+  <!-- ===== Fonts: Space Grotesk (headings) + Inter (body) + JetBrains Mono (code details) ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Scroll progress: a straight horizontal line -->
+  <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+
+  <!-- Subtle fixed backgrounds: grid + diagonal lines (no circles) -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-diagonals" aria-hidden="true"></div>
+
+  <!-- ================= NAVBAR (editor tabs, all rectangular) ================= -->
+  <header class="navbar" id="navbar">
+    <nav class="container nav-inner" aria-label="Main navigation">
+      <a class="logo" href="#hero"><span class="logo-mark">◆</span>&nbsp;gaganashree<span class="logo-dot">.</span>dev</a>
+
+      <ul class="nav-tabs" id="navLinks">
+        <li><a href="#about"   class="tab">about.py</a></li>
+        <li><a href="#skills"  class="tab">skills.c</a></li>
+        <li><a href="#education" class="tab">edu.json</a></li>
+        <li><a href="#projects" class="tab tab-violet">projects.js</a></li>
+        <li><a href="#achievements" class="tab tab-amber">wins.md</a></li>
+        <li><a href="#resume"  class="tab">resume.pdf</a></li>
+        <li><a href="#contact" class="tab">contact.sh</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Square theme switch -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark and light theme" aria-pressed="false">■ DARK</button>
+        <!-- Hamburger made of three straight lines -->
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+  <!-- ================= HERO (terminal window) ================= -->
+  <section id="hero" class="hero" aria-label="Introduction">
+    <div class="container hero-inner">
+
+      <div class="hero-text">
+        <!-- Terminal / editor window with typing effect -->
+        <div class="terminal" role="img" aria-label="A terminal window that types the roles: CSE Student, AI Enthusiast, Python Developer">
+          <div class="term-bar">
+            <span class="sq sq-red"></span><span class="sq sq-amber"></span><span class="sq sq-mint"></span>
+            <span class="term-title mono">gaganashree@pesitm — editor</span>
+          </div>
+          <div class="term-body mono">
+            <p class="term-line"><span class="prompt">&gt;</span> whoami</p>
+            <p class="term-line term-output"><span id="typed"></span><span class="typed-cursor" aria-hidden="true">▮</span></p>
+            <p class="term-line dim">&gt; B.E. CSE @ PESITM Shivamogga · 3rd Sem · CGPA 7.35</p>
+          </div>
+        </div>
+
+        <!-- Name: MEDIUM size (36–48px via clamp), one line, one place -->
+        <h1 class="hero-name">Hello, I'm <span class="name-accent">Gaganashree</span></h1>
+
+        <p class="hero-sub">B.E. Computer Science student at PESITM, Shivamogga — building useful software with AI at its heart.</p>
+
+        <!-- Rectangular "currently learning" badge -->
+        <span class="learning-badge">
+          <span class="pulse-sq" aria-hidden="true"></span> Currently learning: <strong>[ADD HERE]</strong>
+        </span>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#projects">View Projects <span aria-hidden="true">→</span></a>
+          <a class="btn btn-primary" href="files/Gaganashree_Professional_Resume.pdf" download>⬇ Download Resume</a>
+          <a class="btn btn-ghost" href="#contact">Contact Me</a>
+        </div>
+      </div>
+
+      <!-- Square photo frame with colored offset border -->
+      <div class="hero-photo">
+        <div class="photo-frame">
+          <div class="photo-offset" aria-hidden="true"></div>
+          <!-- Fallback: square placeholder with initial "G" if the file is missing -->
+          <img src="images/gaganashree.jpg" alt="Portrait photo of Gaganashree"
+               onerror="this.onerror=null;this.src='data:image/svg+xml,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 300 320&quot;><rect width=&quot;300&quot; height=&quot;320&quot; fill=&quot;%230d1524&quot;/><rect x=&quot;14&quot; y=&quot;14&quot; width=&quot;272&quot; height=&quot;292&quot; fill=&quot;none&quot; stroke=&quot;%2322d3ee&quot; stroke-width=&quot;4&quot;/><text x=&quot;150&quot; y=&quot;185&quot; font-size=&quot;130&quot; text-anchor=&quot;middle&quot; fill=&quot;%2322d3ee&quot; font-family=&quot;monospace&quot;>G</text></svg>';"
+               id="heroPhoto">
+        </div>
+        <p class="photo-caption mono">~/images/gaganashree.jpg</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT (about.py · cyan) ================= -->
+  <section id="about" aria-label="About me">
+    <div class="container">
+      <p class="file-kicker reveal mono">├── <span class="fk-cyan">about.py</span></p>
+      <h2 class="section-title reveal">About <span class="grad-cyan">Me</span></h2>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I'm a 3rd-semester Computer Science &amp; Engineering student at PES Institute of Technology and Management, Shivamogga, with a CGPA of 7.35. I care about artificial intelligence and about software that actually helps people.</p>
+          <p>At the DECODEX hackathon I worked in a team of two to build an AI-based skin condition classifier — a real problem, a tight deadline, and a working prototype at the end. I pick up new tools quickly, work well with others, and enjoy the creative side of problem-solving.</p>
+          <div class="strength-chips" aria-label="Strengths">
+            <span class="chip chip-cyan">Quick Learner</span>
+            <span class="chip chip-cyan">Teamwork</span>
+            <span class="chip chip-cyan">Creativity</span>
+            <span class="chip chip-cyan">Adaptability</span>
+          </div>
+        </div>
+
+        <div class="fact-cards reveal">
+          <div class="fact-card glass reveal"><span class="fact-icon">🎓</span><div><h3>Education</h3><p>B.E. CSE, PESITM Shivamogga</p></div></div>
+          <div class="fact-card glass reveal"><span class="fact-icon">★</span><div><h3>CGPA</h3><p><span class="counter" data-target="7.35" data-decimals="2">0</span> / 10</p></div></div>
+          <div class="fact-card glass reveal"><span class="fact-icon">📍</span><div><h3>Location</h3><p>Shivamogga, Karnataka</p></div></div>
+          <div class="fact-card glass reveal"><span class="fact-icon">🤖</span><div><h3>Interests</h3><p>AI · Software Dev · Web Dev</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SKILLS (skills.c · mint) ================= -->
+  <section id="skills" aria-label="Skills">
+    <div class="container">
+      <p class="file-kicker reveal mono">├── <span class="fk-mint">skills.c</span></p>
+      <h2 class="section-title reveal">Skills &amp; <span class="grad-mint">Tools</span></h2>
+      <p class="section-sub reveal">Only what I actually know — no invented percentages.</p>
+
+      <div class="skill-groups">
+        <div class="skill-card glass reveal">
+          <h3>💻 Languages</h3>
+          <div class="skill-chips">
+            <span class="skill-chip">C</span>
+            <span class="skill-chip">Python</span>
+          </div>
+        </div>
+        <div class="skill-card glass reveal">
+          <h3>🧠 Core Strengths</h3>
+          <div class="skill-chips">
+            <span class="skill-chip">Logical Problem-Solving</span>
+            <span class="skill-chip">Teamwork</span>
+          </div>
+        </div>
+        <div class="skill-card glass reveal">
+          <h3>🌱 Currently Exploring</h3>
+          <div class="skill-chips">
+            <span class="skill-chip chip-placeholder">[ADD HERE — real skills you know]</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EDUCATION (edu.json · cyan) ================= -->
+  <section id="education" aria-label="Education">
+    <div class="container">
+      <p class="file-kicker reveal mono">├── <span class="fk-cyan">edu.json</span></p>
+      <h2 class="section-title reveal">Edu<span class="grad-cyan">cation</span></h2>
+
+      <div class="edu-card glass reveal">
+        <div class="edu-accent" aria-hidden="true"></div>
+        <h3>B.E. — Computer Science &amp; Engineering</h3>
+        <p class="edu-place">PES Institute of Technology and Management (PESITM), Shivamogga, Karnataka</p>
+        <p class="edu-meta">3rd Semester · CGPA 7.35 · Expected graduation: <span class="placeholder-inline">[ADD YEAR]</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS (projects.js · violet) ================= -->
+  <section id="projects" aria-label="Projects">
+    <div class="container">
+      <p class="file-kicker reveal mono">├── <span class="fk-violet">projects.js</span></p>
+      <h2 class="section-title reveal">Featured <span class="grad-violet">Projects</span></h2>
+      <p class="section-sub reveal">Real projects only.</p>
+
+      <div class="projects-grid">
+        <article class="project-card glass reveal lift">
+          <h3>AI-Based Skin Condition Image Classification</h3>
+          <p class="pc-desc">Built at the DECODEX Hackathon (PESITM) in a team of 2 — an AI model that classifies skin conditions from images. My role: brainstorming, idea development, teamwork and presenting.</p>
+          <div class="placeholder-note">[ADD HERE — dataset, model, accuracy, what you personally built]</div>
+          <div class="tech-tags">
+            <span class="tag tag-violet">Python</span>
+            <span class="tag tag-cyan">AI / ML</span>
+            <span class="tag chip-placeholder">[ADD tech]</span>
+          </div>
+          <div class="project-links">
+            <a class="btn-sm btn-violet" href="https://github.com/gaganashreega" target="_blank" rel="noopener">GitHub ↗</a>
+            <a class="btn-sm btn-ghost-sm" href="#" onclick="return false" title="[ADD demo link]">Demo</a>
+          </div>
+        </article>
+
+        <article class="project-card glass reveal lift">
+          <h3>[ADD HERE — Project 2 title]</h3>
+          <p class="pc-desc">[ADD HERE — 1–2 line description of what it does and why you built it.]</p>
+          <div class="tech-tags">
+            <span class="tag chip-placeholder">[tech 1]</span>
+            <span class="tag chip-placeholder">[tech 2]</span>
+          </div>
+          <div class="project-links">
+            <a class="btn-sm btn-violet" href="https://github.com/gaganashreega" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card glass reveal lift">
+          <h3>[ADD HERE — Project 3 title]</h3>
+          <p class="pc-desc">[ADD HERE — 1–2 line description.]</p>
+          <div class="tech-tags">
+            <span class="tag chip-placeholder">[tech 1]</span>
+            <span class="tag chip-placeholder">[tech 2]</span>
+          </div>
+          <div class="project-links">
+            <a class="btn-sm btn-violet" href="https://github.com/gaganashreega" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ACHIEVEMENTS (wins.md · amber) ================= -->
+  <section id="achievements" aria-label="Achievements and experience">
+    <div class="container">
+      <p class="file-kicker reveal mono">├── <span class="fk-amber">wins.md</span></p>
+      <h2 class="section-title reveal">Achievements &amp; <span class="grad-amber">Experience</span></h2>
+
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <span class="timeline-date mono">DECODEX Hackathon · [ADD YEAR]</span>
+          <h3>Participant — AI Track</h3>
+          <p class="timeline-place">PESITM, Shivamogga · Team of 2</p>
+          <ul>
+            <li>Co-built an AI-based skin condition image classifier, from idea to working prototype.</li>
+            <li>Drove brainstorming and idea development for the problem statement.</li>
+            <li>Presented the project and its healthcare impact to judges.</li>
+          </ul>
+        </div>
+        <!-- [ADD HERE] more achievements as they happen -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= RESUME (resume.pdf · cyan) ================= -->
+  <section id="resume" aria-label="Resume">
+    <div class="container">
+      <p class="file-kicker reveal mono">├── <span class="fk-cyan">resume.pdf</span></p>
+      <h2 class="section-title reveal">Down<span class="grad-cyan">load</span> Resume</h2>
+
+      <div class="resume-card glass reveal">
+        <div class="resume-preview" aria-hidden="true">
+          <span class="pdf-badge">PDF</span>
+          <p class="mono">files/Gaganashree_Professional_Resume.pdf</p>
+        </div>
+        <div class="resume-info">
+          <h3>My Resume</h3>
+          <p>A one-page summary of my education, skills and projects. Place your PDF at <code>files/Gaganashree_Professional_Resume.pdf</code> — the button below downloads it.</p>
+          <a class="btn btn-primary" href="files/Gaganashree_Professional_Resume.pdf" download>⬇ Download PDF</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT (contact.sh · cyan) ================= -->
+  <section id="contact" aria-label="Contact">
+    <div class="container">
+      <p class="file-kicker reveal mono">└── <span class="fk-cyan">contact.sh</span></p>
+      <h2 class="section-title reveal">Let's <span class="grad-cyan">Talk</span></h2>
+      <p class="section-sub reveal">Questions, collabs or opportunities — my inbox is open.</p>
+
+      <div class="contact-grid">
+        <!-- Quick links (rectangular) -->
+        <div class="contact-quick reveal">
+          <a class="quick-link glass reveal" href="mailto:gaganashreega25@gmail.com">
+            <span class="ql-icon">✉</span>
+            <div><h3>Email</h3><p>gaganashreega25@gmail.com</p></div>
+          </a>
+          <a class="quick-link glass reveal" href="tel:+919380710546">
+            <span class="ql-icon">▦</span>
+            <div><h3>Phone</h3><p>+91 93807 10546</p></div>
+          </a>
+          <a class="quick-link glass reveal" href="https://github.com/gaganashreega" target="_blank" rel="noopener">
+            <span class="ql-icon">▢</span>
+            <div><h3>GitHub</h3><p>github.com/gaganashreega</p></div>
+          </a>
+          <a class="quick-link glass reveal" href="https://www.linkedin.com/in/gaganashree-ga-b0935543b" target="_blank" rel="noopener">
+            <span class="ql-icon">▣</span>
+            <div><h3>LinkedIn</h3><p>gaganashree-ga</p></div>
+          </a>
+        </div>
+
+        <!-- Form with JavaScript validation -->
+        <form class="contact-form glass reveal" id="contactForm" novalidate>
+          <div class="form-field">
+            <label for="f-name">Name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Your name" required>
+            <p class="form-error" id="err-name" role="alert" aria-live="polite"></p>
+          </div>
+          <div class="form-field">
+            <label for="f-email">Email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+            <p class="form-error" id="err-email" role="alert" aria-live="polite"></p>
+          </div>
+          <div class="form-field">
+            <label for="f-message">Message</label>
+            <textarea id="f-message" name="message" rows="5" placeholder="What's on your mind?" required></textarea>
+            <p class="form-error" id="err-message" role="alert" aria-live="polite"></p>
+          </div>
+          <button class="btn btn-primary" type="submit">Send Message →</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <!-- Square back-to-top button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">▲</button>
+
+  <footer>
+    <p>Designed and built by <span class="name-accent">Gaganashree</span> · © <span id="year"></span></p>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
